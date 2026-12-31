@@ -14,8 +14,8 @@ class const:
     Point = namedtuple('Point',['x','y'])
     BLOCK_SIZE = 20
     SPEED = 5
-    COLORS={"white":(255,255,255),"red":(255,0,0),"black":(0,0,0),
-            "blue":(0,0,255),"green":(0,255,0)}
+    COLORS={"white":(255,255,255),"red":(200,0,0),"black":(0,0,0),
+            "blue":(0,0,225),"green":(0,255,0),"brown":(165,42,42)}
     pygame.font.init()
     FONT=pygame.font.SysFont('arial',19)
 
@@ -30,7 +30,7 @@ class Snake_Game:
         pygame.display.set_caption('Snake Game')
         self.clock=pygame.time.Clock()
 
-        self.direction=Directions.RIGHT
+        self.direction=Directions.UP
         
         self.head=const.Point(self.width/2,self.height/2)
         #print(self.head)
